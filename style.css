@@ -1,0 +1,157 @@
+body {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #667eea; /* Vibrant Purple */
+        }
+
+        html {
+            height: 100%;
+        }
+
+        .game-container {
+            min-height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 32px 24px;
+        }
+
+        .game-card {
+            width: 100%;
+            max-width: 480px;
+            background-color: white; /* Added so text is visible on purple bg */
+            border-radius: 24px;
+            padding: 48px 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            margin: 0 0 12px 0;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .instructions {
+            text-align: center;
+            margin: 0 0 32px 0;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        .game-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            padding: 16px 20px;
+            border-radius: 12px;
+            font-weight: 600;
+        }
+
+        .attempts-label {
+            font-weight: 700;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        input[type="number"] {
+            width: 100%;
+            padding: 16px 20px;
+            font-size: 1.125rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease;
+            font-weight: 600;
+        }
+
+        input[type="number"]:focus {
+            outline: none;
+            border-color: #00bcd4; /* Matches primary action */
+        }
+
+        .button-group {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        button {
+            flex: 1;
+            padding: 16px 24px;
+            font-size: 1rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: white; /* Ensure text is readable on colored buttons */
+        }
+
+        .submit-btn {
+            background-color: #00bcd4; /* Cyan */
+        }
+
+        .submit-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 188, 212, 0.4);
+            filter: brightness(1.1);
+        }
+
+        .reset-btn {
+            background-color: #ff6b6b; /* Coral Red */
+        }
+
+        .reset-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+            filter: brightness(1.1);
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .feedback {
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            margin-top: 20px;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .feedback.hidden {
+            opacity: 0;
+            transform: scale(0.95);
+        }
+
+        .feedback.show {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .error-message {
+            font-size: 0.875rem;
+            margin-top: 8px;
+            min-height: 20px;
+            font-weight: 600;
+            color: #ff6b6b;
+        }
